@@ -37,3 +37,7 @@ __pycache__/
 
 # Private assessment state at any depth; retained locally, never distributed.
 .unaltramesa/
+
+# Unaltramesa private assessment data; retained, never published.
+/.unaltramesa/
+/sandbox/revisions/
