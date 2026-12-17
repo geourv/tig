@@ -1,0 +1,71 @@
+{
+  "kind": "unaltraweb.original-private-archive",
+  "schema_version": 1,
+  "purpose": "private-archive",
+  "consumer_repository": {
+    "remote": "origin",
+    "host": "github.com",
+    "repository": "geourv/tig"
+  },
+  "archive_id": "tig-municipal-starter",
+  "archive": {
+    "path": "assets/projectes/vila-seca/projecte-tig-vila-seca.zip",
+    "sha256": "284d5585e85c2b2d27bb3333d29085de90712e54bc8a777ea7c958f6d2efe2d2",
+    "bytes": 58051
+  },
+  "snapshot": "sandbox/original-archives/tig-municipal-starter/private-pilot-01",
+  "classification": {
+    "kind": "initial-project",
+    "role": "unknown",
+    "language": "unknown",
+    "human_approval": "unknown",
+    "native_reopen": "not-performed",
+    "scientific_validation": "not-performed",
+    "full_offline": "requires-network"
+  },
+  "evidence": [
+    {
+      "id": "original-readme",
+      "role": "metadata",
+      "file": {
+        "path": "assets/projectes/vila-seca/README.md",
+        "sha256": "f7f3ae46af8da079bc5eb3726fd5d9d66ff5e78150ef6ff97d10c4b4095ea0a7",
+        "bytes": 5187
+      }
+    },
+    {
+      "id": "original-checksums",
+      "role": "checksums",
+      "file": {
+        "path": "assets/projectes/vila-seca/SHA256SUMS",
+        "sha256": "78db9dd19d5946b63ef1fe706bf9f21cd3b23317428e4f84585855525aa578cd",
+        "bytes": 530
+      }
+    }
+  ],
+  "member_references": [
+    {
+      "role": "metadata",
+      "path": "projecte-tig-vila-seca/README.md",
+      "sha256": "f7f3ae46af8da079bc5eb3726fd5d9d66ff5e78150ef6ff97d10c4b4095ea0a7"
+    },
+    {
+      "role": "provenance",
+      "path": "projecte-tig-vila-seca/procedencia.yml",
+      "sha256": "8b49c76d07dcf7c6a788bebd794cba5bacbd88e60f06b21c3ba25b4f0b35d38d"
+    },
+    {
+      "role": "checksums",
+      "path": "projecte-tig-vila-seca/SHA256SUMS",
+      "sha256": "78db9dd19d5946b63ef1fe706bf9f21cd3b23317428e4f84585855525aa578cd"
+    }
+  ],
+  "checksums": [
+    {
+      "source": "member",
+      "path": "projecte-tig-vila-seca/SHA256SUMS",
+      "scope": "members",
+      "base": "projecte-tig-vila-seca"
+    }
+  ]
+}
