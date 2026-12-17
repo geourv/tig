@@ -1,0 +1,48 @@
+{
+  "kind": "unaltraweb.manual-product-paths",
+  "schema_version": 1,
+  "consumer_repository": {
+    "remote": "origin",
+    "host": "github.com",
+    "repository": "geourv/tig"
+  },
+  "targets": {
+    "mega-private": {
+      "driver": "s3",
+      "endpoint": "https://s3.eu-barcelona-1.megas4.com",
+      "region": "eu-barcelona-1",
+      "bucket": "tig",
+      "visibility": "private",
+      "audiences": [
+        "private"
+      ],
+      "auth_ref": "tig-s4-host"
+    }
+  },
+  "routes": {
+    "manual": {
+      "target": "mega-private",
+      "folder": "manual"
+    },
+    "practices": {
+      "target": "mega-private",
+      "folder": "practices"
+    },
+    "assignments": {
+      "target": "mega-private",
+      "folder": "assignments"
+    },
+    "data_teams": {
+      "target": "mega-private",
+      "folder": "data_teams"
+    },
+    "itemarium": {
+      "target": "mega-private",
+      "folder": "itemarium"
+    },
+    "sources": {
+      "target": "mega-private",
+      "folder": "sources"
+    }
+  }
+}
