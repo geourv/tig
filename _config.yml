@@ -115,6 +115,7 @@ unaltraweb:
     manual: true
     readings: true
   manual:
+    id: tig
     collection: chapters
     show_chapter_index: true
     cover_image: /assets/img/manual-cover-ca.png

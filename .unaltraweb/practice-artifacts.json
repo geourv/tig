@@ -1,0 +1,38 @@
+{
+  "kind": "unaltraweb.practice-artifact-storage",
+  "schema_version": 3,
+  "consumer_repository": {
+    "remote": "origin",
+    "host": "github.com",
+    "repository": "geourv/tig"
+  },
+  "publication": {
+    "kind": "gacontext.publication-policy",
+    "schema_version": 1,
+    "project_id": "tig",
+    "default_target": "mega-private",
+    "targets": {
+      "mega-private": {
+        "driver": "s3",
+        "endpoint": "https://s3.eu-barcelona-1.megas4.com",
+        "region": "eu-barcelona-1",
+        "bucket": "tig",
+        "prefix": "practiques/ca",
+        "visibility": "private",
+        "audiences": ["private"],
+        "auth_ref": "tig-s4-host"
+      }
+    }
+  },
+  "artifacts": {
+    "tig-municipal-starter": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tig-municipal-starter/private-pilot-01/receipt.json",
+      "receipt_sha256": "0ee873fabd51ecea52a886534eb754e8361f7395fbce946a2818786d7451c4f7",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    }
+  }
+}
