@@ -36,9 +36,15 @@
       "target": "mega-private",
       "folder": "data_teams"
     },
+    "exams": {
+      "target": "mega-private",
+      "folder": "exams",
+      "assessment_layout": "practical-exams"
+    },
     "itemarium": {
       "target": "mega-private",
-      "folder": "itemarium"
+      "folder": "itemarium",
+      "assessment_layout": "itemarium-exports"
     },
     "sources": {
       "target": "mega-private",
